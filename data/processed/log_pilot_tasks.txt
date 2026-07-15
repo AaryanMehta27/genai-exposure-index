@@ -1,0 +1,21 @@
+[2026-06-04T09:02:38.037788+00:00] ======================================================================
+[2026-06-04T09:02:38.037964+00:00] 03_score_tasks.py (synchronous) starting
+[2026-06-04T09:02:38.038223+00:00] Input  : C:\Users\aarya\OneDrive\Desktop\Graduation_Project_Data\MAEI_Project\Grad-Project\v2\data\processed\pilot_tasks.csv
+[2026-06-04T09:02:38.038353+00:00] Output : C:\Users\aarya\OneDrive\Desktop\Graduation_Project_Data\MAEI_Project\Grad-Project\v2\data\processed
+[2026-06-04T09:02:38.038476+00:00] Model  : gpt-4o-2024-11-20  Temp: 0  Seed: 20260603  MaxTokens: 600
+[2026-06-04T09:02:38.042038+00:00] Pace   : 6.0s/request   Cost cap: $150.0
+[2026-06-04T09:02:38.566189+00:00] Loaded 75 task(s) from pilot_tasks.csv
+[2026-06-04T09:02:38.567473+00:00] Tasks to score this session: 75
+[2026-06-04T09:05:04.345835+00:00]   progress 25/75  PASS=20 GATED=5 FAIL=0  tokens(in/cached/out)=47,743/23,552/4,216  est_cost=$0.13
+[2026-06-04T09:07:33.989291+00:00]   progress 50/75  PASS=23 GATED=27 FAIL=0  tokens(in/cached/out)=95,491/48,128/8,333  est_cost=$0.26
+[2026-06-04T09:10:04.213867+00:00]   progress 75/75  PASS=37 GATED=38 FAIL=0  tokens(in/cached/out)=143,249/73,728/12,486  est_cost=$0.39
+[2026-06-04T09:10:04.242002+00:00] 
+[2026-06-04T09:10:04.242139+00:00] === FINAL SUMMARY (all sessions) ===
+[2026-06-04T09:10:04.242253+00:00]   Tasks in scored CSV : 75
+[2026-06-04T09:10:04.242384+00:00]   PASS  (non-zero)    : 37
+[2026-06-04T09:10:04.242475+00:00]   GATED (composite 0) : 38
+[2026-06-04T09:10:04.242585+00:00]   TERMINAL_FAILURE    : 0  (excluded from index per Section 3.2)
+[2026-06-04T09:10:04.242686+00:00]   This session tokens (in/cached/out): 143,249/73,728/12,486
+[2026-06-04T09:10:04.242776+00:00]   This session est. cost: $0.39
+[2026-06-04T09:10:04.242865+00:00]   Scored CSV : C:\Users\aarya\OneDrive\Desktop\Graduation_Project_Data\MAEI_Project\Grad-Project\v2\data\processed\scored_pilot_tasks.csv
+[2026-06-04T09:10:04.242971+00:00]   Progress   : C:\Users\aarya\OneDrive\Desktop\Graduation_Project_Data\MAEI_Project\Grad-Project\v2\data\processed\progress_pilot_tasks.jsonl

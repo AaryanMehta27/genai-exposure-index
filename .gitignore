@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Large / regenerable artifacts (kept out of the repo)
+*.npy
+*.pkl
+models/
+data/raw/
+
+# API keys / secrets — never commit
+*.key
+.env
+key.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

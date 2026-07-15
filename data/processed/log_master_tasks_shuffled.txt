@@ -1,0 +1,44 @@
+[2026-06-06T11:01:28.730954+00:00] ======================================================================
+[2026-06-06T11:01:28.731173+00:00] 03_score_tasks.py (synchronous) starting
+[2026-06-06T11:01:28.731342+00:00] Input  : C:\Users\aarya\OneDrive\Desktop\Graduation_Project_Data\MAEI_Project\Grad-Project\v2\data\processed\master_tasks_shuffled.csv
+[2026-06-06T11:01:28.731497+00:00] Output : C:\Users\aarya\OneDrive\Desktop\Graduation_Project_Data\MAEI_Project\Grad-Project\v2\data\processed
+[2026-06-06T11:01:28.731623+00:00] Model  : gpt-4o-2024-11-20  Temp: 0  Seed: 20260603  MaxTokens: 600
+[2026-06-06T11:01:28.731897+00:00] Pace   : 6.0s/request   Cost cap: $150.0
+[2026-06-06T11:01:29.477550+00:00] Loaded 18796 task(s) from master_tasks_shuffled.csv
+[2026-06-06T11:01:29.481559+00:00] Tasks to score this session: 18796
+[2026-06-06T11:03:55.365354+00:00]   progress 25/18796  PASS=12 GATED=13 FAIL=0  tokens(in/cached/out)=47,798/21,504/4,268  est_cost=$0.14
+[2026-06-06T11:06:29.341153+00:00]   progress 50/18796  PASS=22 GATED=28 FAIL=0  tokens(in/cached/out)=95,534/47,104/8,392  est_cost=$0.26
+[2026-06-06T11:08:55.233476+00:00]   progress 75/18796  PASS=33 GATED=42 FAIL=0  tokens(in/cached/out)=143,254/72,704/12,607  est_cost=$0.39
+[2026-06-06T11:11:25.630579+00:00]   progress 100/18796  PASS=42 GATED=58 FAIL=0  tokens(in/cached/out)=191,001/98,304/16,771  est_cost=$0.52
+[2026-06-06T11:13:55.243313+00:00]   progress 125/18796  PASS=49 GATED=76 FAIL=0  tokens(in/cached/out)=238,714/122,880/20,957  est_cost=$0.65
+[2026-06-06T11:16:25.536345+00:00]   progress 150/18796  PASS=65 GATED=85 FAIL=0  tokens(in/cached/out)=286,480/148,480/25,118  est_cost=$0.78
+[2026-06-06T11:18:55.069794+00:00]   progress 175/18796  PASS=75 GATED=100 FAIL=0  tokens(in/cached/out)=334,250/174,080/29,283  est_cost=$0.91
+[2026-06-06T11:21:25.105680+00:00]   progress 200/18796  PASS=82 GATED=118 FAIL=0  tokens(in/cached/out)=381,998/199,680/33,492  est_cost=$1.04
+[2026-06-06T11:23:54.685095+00:00]   progress 225/18796  PASS=97 GATED=128 FAIL=0  tokens(in/cached/out)=429,684/225,280/37,662  est_cost=$1.17
+[2026-06-06T11:26:25.552491+00:00]   progress 250/18796  PASS=109 GATED=141 FAIL=0  tokens(in/cached/out)=477,430/250,880/41,808  est_cost=$1.30
+[2026-06-06T11:28:54.860087+00:00]   progress 275/18796  PASS=120 GATED=155 FAIL=0  tokens(in/cached/out)=525,157/276,480/46,042  est_cost=$1.43
+[2026-06-06T11:31:25.453685+00:00]   progress 300/18796  PASS=134 GATED=166 FAIL=0  tokens(in/cached/out)=572,884/302,080/50,183  est_cost=$1.56
+[2026-06-06T11:33:54.801598+00:00]   progress 325/18796  PASS=147 GATED=178 FAIL=0  tokens(in/cached/out)=620,710/327,680/54,363  est_cost=$1.69
+[2026-06-06T11:36:25.134439+00:00]   progress 350/18796  PASS=152 GATED=198 FAIL=0  tokens(in/cached/out)=668,533/353,280/58,382  est_cost=$1.81
+[2026-06-06T11:38:54.933090+00:00]   progress 375/18796  PASS=164 GATED=211 FAIL=0  tokens(in/cached/out)=716,302/378,880/62,575  est_cost=$1.94
+[2026-06-06T11:41:25.593721+00:00]   progress 400/18796  PASS=176 GATED=224 FAIL=0  tokens(in/cached/out)=764,079/404,480/66,734  est_cost=$2.07
+[2026-06-06T11:43:59.046718+00:00]   progress 425/18796  PASS=187 GATED=238 FAIL=0  tokens(in/cached/out)=811,765/430,080/70,788  est_cost=$2.20
+[2026-06-06T11:46:28.947288+00:00]   progress 450/18796  PASS=201 GATED=249 FAIL=0  tokens(in/cached/out)=859,445/455,680/74,963  est_cost=$2.33
+[2026-06-06T11:48:59.346016+00:00]   progress 475/18796  PASS=210 GATED=265 FAIL=0  tokens(in/cached/out)=907,201/481,280/79,108  est_cost=$2.46
+[2026-06-06T11:51:29.194378+00:00]   progress 500/18796  PASS=225 GATED=275 FAIL=0  tokens(in/cached/out)=954,946/506,880/83,316  est_cost=$2.59
+[2026-06-06T11:53:59.098914+00:00]   progress 525/18796  PASS=236 GATED=289 FAIL=0  tokens(in/cached/out)=1,002,706/532,480/87,411  est_cost=$2.72
+[2026-06-06T11:56:29.131228+00:00]   progress 550/18796  PASS=246 GATED=304 FAIL=0  tokens(in/cached/out)=1,050,454/558,080/91,646  est_cost=$2.84
+[2026-06-06T11:58:59.014717+00:00]   progress 575/18796  PASS=258 GATED=317 FAIL=0  tokens(in/cached/out)=1,098,238/583,680/95,781  est_cost=$2.97
+[2026-06-06T12:01:29.761202+00:00]   progress 600/18796  PASS=269 GATED=331 FAIL=0  tokens(in/cached/out)=1,145,955/608,256/100,019  est_cost=$3.10
+[2026-06-06T12:03:59.173674+00:00]   progress 625/18796  PASS=281 GATED=344 FAIL=0  tokens(in/cached/out)=1,193,687/633,856/104,109  est_cost=$3.23
+[2026-06-06T12:06:29.122890+00:00]   progress 650/18796  PASS=289 GATED=361 FAIL=0  tokens(in/cached/out)=1,241,359/659,456/108,219  est_cost=$3.36
+[2026-06-06T12:08:59.146606+00:00]   progress 675/18796  PASS=301 GATED=374 FAIL=0  tokens(in/cached/out)=1,289,142/685,056/112,351  est_cost=$3.49
+[2026-06-06T12:11:29.247062+00:00]   progress 700/18796  PASS=312 GATED=388 FAIL=0  tokens(in/cached/out)=1,336,843/710,656/116,485  est_cost=$3.62
+[2026-06-06T12:14:02.642383+00:00]   progress 725/18796  PASS=324 GATED=401 FAIL=0  tokens(in/cached/out)=1,384,560/736,256/120,678  est_cost=$3.75
+[2026-06-06T12:15:03.700336+00:00] ======================================================================
+[2026-06-06T12:15:03.700480+00:00] OUT OF API CREDIT at task 10028  (734 task(s) scored this session).
+[2026-06-06T12:15:03.700577+00:00]   Detail: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+[2026-06-06T12:15:03.700686+00:00]   Stopping cleanly — no churn, no wasted spend. To continue:
+[2026-06-06T12:15:03.705041+00:00]     1) Add credit at platform.openai.com (Settings -> Billing).
+[2026-06-06T12:15:03.705131+00:00]     2) Re-run the EXACT SAME command. It resumes from this task.
+[2026-06-06T12:15:03.831518+00:00]   Partial results saved so far: C:\Users\aarya\OneDrive\Desktop\Graduation_Project_Data\MAEI_Project\Grad-Project\v2\data\processed\scored_master_tasks_shuffled.csv
